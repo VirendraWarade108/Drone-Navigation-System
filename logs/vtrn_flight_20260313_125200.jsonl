@@ -1,0 +1,3 @@
+{"t": 0.08, "type": "vtrn_fix", "lat": 30.261980612622413, "lon": 61.45923707380073, "vel_n": 0.0, "vel_e": 0.0, "std_lat_m": 15.0, "std_lon_m": 15.0, "ncc_score": 0.9968, "confidence": "HIGH", "alt_m": 462.3, "source": "INITIALISING"}
+{"t": 14.05, "type": "vtrn_fix", "lat": 30.261877669740812, "lon": 61.45051333800958, "vel_n": -1.364, "vel_e": -99.708, "std_lat_m": 15.04, "std_lon_m": 15.04, "ncc_score": 0.9972, "confidence": "HIGH", "alt_m": 462.3, "source": "VTRN+IMU"}
+{"t": 30.06, "type": "vtrn_fix", "lat": 30.26191680712314, "lon": 61.453824060115075, "vel_n": 1.147, "vel_e": 83.271, "std_lat_m": 15.03, "std_lon_m": 15.03, "ncc_score": 0.9979, "confidence": "HIGH", "alt_m": 462.3, "source": "VTRN+IMU"}
